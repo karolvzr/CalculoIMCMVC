@@ -1,0 +1,26 @@
+@{
+    ViewData["Title"] = "Cálculo de IMC";
+}
+
+<h2>Calculadora de IMC</h2>
+
+<form method="post">
+    <label>Peso (kg):</label>
+    <input type="number" step="0.1" name="peso" required />
+
+    <br><br>
+
+    <label>Altura (m):</label>
+    <input type="number" step="0.01" name="altura" required />
+
+    <br><br>
+
+    <button type="submit">Calcular</button>
+</form>
+
+@if (ViewBag.IMC != null)
+{
+    <h3>Resultado:</h3>
+    <p>IMC: @ViewBag.IMC</p>
+    <p>@ViewBag.Resultado</p>
+}
